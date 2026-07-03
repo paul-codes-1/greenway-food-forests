@@ -1,0 +1,506 @@
+[
+ {
+  "addr": "4146 SPERLING DR",
+  "ac": 19.71,
+  "pva": "38240990",
+  "cab": "N-731",
+  "ws": "EAST HICKMAN",
+  "lbl": "PARCEL",
+  "maintain": "DEVELOPER",
+  "oid": 182,
+  "latlng": [
+   37.984599,
+   -84.40165
+  ]
+ },
+ {
+  "addr": "1750 OLD HIGBEE MILL RD",
+  "ac": 14.69,
+  "pva": "38269570",
+  "cab": "R-609",
+  "ws": "SOUTH ELKHORN",
+  "lbl": "FLOODPLAIN",
+  "maintain": "OWNER",
+  "oid": 507,
+  "latlng": [
+   37.989852,
+   -84.571309
+  ]
+ },
+ {
+  "addr": "446 SOUTHPOINT DR",
+  "ac": 11.07,
+  "pva": "38153570",
+  "cab": "M-522",
+  "ws": "WEST HICKMAN",
+  "lbl": "PARCEL",
+  "maintain": "OWNER",
+  "oid": 314,
+  "latlng": [
+   37.956685,
+   -84.516226
+  ]
+ },
+ {
+  "addr": "771 DAWSON SPRINGS WAY",
+  "ac": 5.95,
+  "pva": "38195670",
+  "cab": "M-975",
+  "ws": "CANE RUN",
+  "lbl": "PARCEL",
+  "maintain": "OWNER",
+  "oid": 331,
+  "latlng": [
+   38.08096,
+   -84.486712
+  ]
+ },
+ {
+  "addr": "1013 JOUETT CREEK DR",
+  "ac": 5.39,
+  "pva": "38239560",
+  "cab": "N-726",
+  "ws": "EAST HICKMAN",
+  "lbl": "PARCEL",
+  "maintain": "OWNER",
+  "oid": 348,
+  "latlng": [
+   37.991052,
+   -84.395743
+  ]
+ },
+ {
+  "addr": "816 HENDERSON DR",
+  "ac": 5.24,
+  "pva": "38076160",
+  "cab": "L-613",
+  "ws": "WEST HICKMAN",
+  "lbl": "PARCEL",
+  "maintain": "OWNER",
+  "oid": 291,
+  "latlng": [
+   37.954674,
+   -84.509296
+  ]
+ },
+ {
+  "addr": "3210 BLACKFORD PKWY",
+  "ac": 5.02,
+  "pva": "38223680",
+  "cab": "R-259",
+  "ws": "NORTH ELKHORN",
+  "lbl": "PARCEL",
+  "maintain": "OWNER",
+  "oid": 177,
+  "latlng": [
+   38.017525,
+   -84.392278
+  ]
+ },
+ {
+  "addr": "832 CHILESBURG CT",
+  "ac": 4.88,
+  "pva": "38088310",
+  "cab": "L-927",
+  "ws": "EAST HICKMAN",
+  "lbl": "PARCEL",
+  "maintain": "DES",
+  "oid": 531,
+  "latlng": [
+   37.995274,
+   -84.401042
+  ]
+ },
+ {
+  "addr": "901 RED MILE RD",
+  "ac": 3.82,
+  "pva": "15254654",
+  "cab": "B-553",
+  "ws": "WOLF RUN",
+  "lbl": "DETENTION",
+  "maintain": "DES",
+  "oid": 530,
+  "latlng": [
+   38.041721,
+   -84.525885
+  ]
+ },
+ {
+  "addr": "4311 TRADITION WAY",
+  "ac": 3.57,
+  "pva": "38120440",
+  "cab": "M-158",
+  "ws": "EAST HICKMAN",
+  "lbl": "PARCEL",
+  "maintain": "OWNER",
+  "oid": 298,
+  "latlng": [
+   37.985937,
+   -84.419799
+  ]
+ },
+ {
+  "addr": "645 MANNINGTON PL",
+  "ac": 3.4,
+  "pva": "38100080",
+  "cab": "M-595",
+  "ws": "SOUTH ELKHORN",
+  "lbl": "DETENTION",
+  "maintain": "DES",
+  "oid": 518,
+  "latlng": [
+   37.998763,
+   -84.545005
+  ]
+ },
+ {
+  "addr": "209 HAYS BLVD",
+  "ac": 3.36,
+  "pva": "38099440",
+  "cab": "L-941",
+  "ws": "EAST HICKMAN",
+  "lbl": "PARCEL",
+  "maintain": "OWNER",
+  "oid": 299,
+  "latlng": [
+   37.984333,
+   -84.418255
+  ]
+ },
+ {
+  "addr": "685 KENOVA TRCE",
+  "ac": 3.05,
+  "pva": "38068630",
+  "cab": "L-541",
+  "ws": "TOWN BRANCH",
+  "lbl": "PARCEL",
+  "maintain": "HOA",
+  "oid": 275,
+  "latlng": [
+   38.09584,
+   -84.536132
+  ]
+ },
+ {
+  "addr": "453 SOUTHPOINT DR",
+  "ac": 2.18,
+  "pva": "38088300",
+  "cab": "L-771",
+  "ws": "WEST HICKMAN",
+  "lbl": "PARCEL",
+  "maintain": "OWNER",
+  "oid": 285,
+  "latlng": [
+   37.959293,
+   -84.518545
+  ]
+ },
+ {
+  "addr": "3190 BLACKFORD PKWY",
+  "ac": 2.18,
+  "pva": "38258360",
+  "cab": "R-259",
+  "ws": "NORTH ELKHORN",
+  "lbl": "PARCEL",
+  "maintain": "OWNER",
+  "oid": 480,
+  "latlng": [
+   38.019076,
+   -84.39446
+  ]
+ },
+ {
+  "addr": "500 BURGIN PASS",
+  "ac": 2.17,
+  "pva": "38133570",
+  "cab": "M-351",
+  "ws": "EAST HICKMAN",
+  "lbl": "PARCEL",
+  "maintain": "OWNER",
+  "oid": 304,
+  "latlng": [
+   37.98568,
+   -84.408405
+  ]
+ },
+ {
+  "addr": "273 RUCCIO WAY",
+  "ac": 1.99,
+  "pva": "38013510",
+  "cab": "K-819",
+  "ws": "SOUTH ELKHORN",
+  "lbl": "DETENTION",
+  "maintain": "DES",
+  "oid": 520,
+  "latlng": [
+   37.998486,
+   -84.530655
+  ]
+ },
+ {
+  "addr": "3200 CLAYS MILL RD",
+  "ac": 1.95,
+  "pva": "38083670",
+  "cab": "L-722",
+  "ws": "TOWN BRANCH",
+  "lbl": "PARCEL",
+  "maintain": "OWNER",
+  "oid": 521,
+  "latlng": [
+   38.001108,
+   -84.545178
+  ]
+ },
+ {
+  "addr": "410 SPORTING CT",
+  "ac": 1.85,
+  "pva": "38013480",
+  "cab": "S-543",
+  "ws": "SOUTH ELKHORN",
+  "lbl": "DETENTION",
+  "maintain": "DES",
+  "oid": 519,
+  "latlng": [
+   37.999586,
+   -84.533383
+  ]
+ },
+ {
+  "addr": "177 BITTERSWEET WAY",
+  "ac": 1.71,
+  "pva": "38058410",
+  "cab": "S-193",
+  "ws": "WEST HICKMAN",
+  "lbl": "PARCEL",
+  "maintain": "OWNER",
+  "oid": 282,
+  "latlng": [
+   37.967443,
+   -84.527062
+  ]
+ },
+ {
+  "addr": "475 WAVELAND MUSEUM LN",
+  "ac": 1.7,
+  "pva": "38242830",
+  "cab": "N-784",
+  "ws": "SOUTH ELKHORN",
+  "lbl": "PARCEL",
+  "maintain": "OWNER",
+  "oid": 223,
+  "latlng": [
+   37.973168,
+   -84.543464
+  ]
+ },
+ {
+  "addr": "3798 PINECREST WAY",
+  "ac": 1.51,
+  "pva": "38244500",
+  "cab": "N-799",
+  "ws": "SOUTH ELKHORN",
+  "lbl": "DETENTION",
+  "maintain": "DES",
+  "oid": 529,
+  "latlng": [
+   37.985377,
+   -84.561588
+  ]
+ },
+ {
+  "addr": "2440 PRESCOTT LN",
+  "ac": 1.5,
+  "pva": "38090790",
+  "cab": "L-950",
+  "ws": "CANE RUN",
+  "lbl": "DETENTION",
+  "maintain": "DES",
+  "oid": 550,
+  "latlng": [
+   38.092649,
+   -84.506543
+  ]
+ },
+ {
+  "addr": "1185 DEER HAVEN LN",
+  "ac": 1.25,
+  "pva": "38182870",
+  "cab": "M-826",
+  "ws": "EAST HICKMAN",
+  "lbl": "PARCEL",
+  "maintain": "OWNER",
+  "oid": 330,
+  "latlng": [
+   37.999712,
+   -84.396565
+  ]
+ },
+ {
+  "addr": "3225 KEITHSHIRE WAY",
+  "ac": 1.19,
+  "pva": "38066850",
+  "cab": "L-537",
+  "ws": "SOUTH ELKHORN",
+  "lbl": "DETENTION",
+  "maintain": "DES",
+  "oid": 517,
+  "latlng": [
+   37.993896,
+   -84.541834
+  ]
+ },
+ {
+  "addr": "817 HENDERSON DR",
+  "ac": 1.02,
+  "pva": "38076170",
+  "cab": "L-613",
+  "ws": "WEST HICKMAN",
+  "lbl": "PARCEL",
+  "maintain": "OWNER",
+  "oid": 286,
+  "latlng": [
+   37.955239,
+   -84.505993
+  ]
+ },
+ {
+  "addr": "3757 KINGS GLEN PARK",
+  "ac": 0.88,
+  "pva": "38266690",
+  "cab": "R-562",
+  "ws": "SOUTH ELKHORN",
+  "lbl": "FLOODPLAIN",
+  "maintain": "OWNER",
+  "oid": 476,
+  "latlng": [
+   37.988678,
+   -84.568082
+  ]
+ },
+ {
+  "addr": "4154 STARRUSH PL",
+  "ac": 0.58,
+  "pva": "38226250",
+  "cab": "N-408",
+  "ws": "EAST HICKMAN",
+  "lbl": "PARCEL",
+  "maintain": "OWNER",
+  "oid": 390,
+  "latlng": [
+   37.985517,
+   -84.399191
+  ]
+ },
+ {
+  "addr": "652 SKYVIEW LN",
+  "ac": 0.5,
+  "pva": "38172130",
+  "cab": "M-724",
+  "ws": "TOWN BRANCH",
+  "lbl": "PARCEL",
+  "maintain": "OWNER",
+  "oid": 208,
+  "latlng": [
+   38.096893,
+   -84.534243
+  ]
+ },
+ {
+  "addr": "4555 PARSONS LANE",
+  "ac": 0.4,
+  "pva": "38115270",
+  "cab": "M-122",
+  "ws": "EAST HICKMAN",
+  "lbl": "PARCEL",
+  "maintain": "OWNER",
+  "oid": 216,
+  "latlng": [
+   37.983401,
+   -84.409192
+  ]
+ },
+ {
+  "addr": "4020 TODDS RD",
+  "ac": 0.38,
+  "pva": "38082090",
+  "cab": "L-688",
+  "ws": "EAST HICKMAN",
+  "lbl": "PARCEL",
+  "maintain": "OWNER",
+  "oid": 290,
+  "latlng": [
+   37.994842,
+   -84.397082
+  ]
+ },
+ {
+  "addr": "4793 WILLMAN WAY",
+  "ac": 0.36,
+  "pva": "38239980",
+  "cab": "N-727",
+  "ws": "EAST HICKMAN",
+  "lbl": "PARCEL",
+  "maintain": "OWNER",
+  "oid": 203,
+  "latlng": [
+   37.986362,
+   -84.400762
+  ]
+ },
+ {
+  "addr": "414 HAYS BLVD",
+  "ac": 0.33,
+  "pva": "38141450",
+  "cab": "M-413",
+  "ws": "EAST HICKMAN",
+  "lbl": "PARCEL",
+  "maintain": "OWNER",
+  "oid": 319,
+  "latlng": [
+   37.983008,
+   -84.409032
+  ]
+ },
+ {
+  "addr": "1028 BRYCE PT",
+  "ac": 0.07,
+  "pva": "38082020",
+  "cab": "L-688",
+  "ws": "EAST HICKMAN",
+  "lbl": "PARCEL",
+  "maintain": "OWNER",
+  "oid": 307,
+  "latlng": [
+   37.995981,
+   -84.398201
+  ]
+ },
+ {
+  "addr": "408 LANARKSHIRE PL",
+  "ac": 0.04,
+  "pva": "38187260",
+  "cab": "M-433",
+  "ws": "EAST HICKMAN",
+  "lbl": "PARCEL",
+  "maintain": "OWNER",
+  "oid": 320,
+  "latlng": [
+   37.982076,
+   -84.40783
+  ]
+ },
+ {
+  "addr": "3254 TRANQUILITY PT",
+  "ac": 0.04,
+  "pva": "38256510",
+  "cab": "R-177",
+  "ws": "NORTH ELKHORN",
+  "lbl": "PARCEL",
+  "maintain": "OWNER",
+  "oid": 463,
+  "latlng": [
+   38.023731,
+   -84.393667
+  ]
+ }
+]

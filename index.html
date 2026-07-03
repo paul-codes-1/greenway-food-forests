@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Greenway → Food Forest Inventory · Fayette County</title>
+<style>*,*::before,*::after{box-sizing:border-box}</style>
+<style>
+:root {
+  --paper:#f7f8f5; --ink:#1f2a24; --spruce:#2e5d43; --moss:#7c9282; --clay:#a8622e;
+  --hair:#dde2dc; --card:#ffffff; --mut:#5b6a60;
+}
+html { background:var(--paper); }
+body { margin:0; color:var(--ink); font:16px/1.55 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+.wrap { max-width:880px; margin:0 auto; padding:48px 24px 96px; }
+h1,h2 { font-family:"Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif; text-wrap:balance; }
+h1 { font-size:2.1rem; line-height:1.15; margin:0 0 .35rem; }
+.kicker { text-transform:uppercase; letter-spacing:.14em; font-size:.72rem; color:var(--spruce); font-weight:600; margin-bottom:14px; }
+.lede { color:var(--mut); max-width:64ch; margin:0 0 28px; }
+.stats { display:flex; gap:12px; flex-wrap:wrap; margin:0 0 40px; }
+.stat { background:var(--card); border:1px solid var(--hair); border-radius:6px; padding:14px 18px; flex:1 1 150px; }
+.stat b { display:block; font-size:1.7rem; font-family:"Iowan Old Style", Palatino, Georgia, serif; color:var(--spruce); font-variant-numeric:tabular-nums; }
+.stat.dim b { color:var(--clay); }
+.stat span { font-size:.8rem; color:var(--mut); }
+.tier { margin:0 0 46px; }
+.tier-head { border-bottom:2px solid var(--spruce); padding-bottom:8px; margin-bottom:18px; }
+.tier-head h2 { margin:0; font-size:1.35rem; }
+.tier-blurb { margin:.3rem 0 0; color:var(--mut); font-size:.92rem; max-width:70ch; }
+.tier-stat { margin:.3rem 0 0; font-size:.85rem; color:var(--spruce); }
+.tier-none .tier-head, .tier-intent_only .tier-head, .tier-detention_transfer .tier-head { border-bottom-color:var(--hair); }
+.parcel { background:var(--card); border:1px solid var(--hair); border-radius:6px; padding:16px 18px; margin-bottom:12px; }
+.parcel-head { display:flex; justify-content:space-between; align-items:baseline; gap:16px; }
+.addr strong { font-size:1.05rem; }
+.addr .sub { display:block; font-size:.8rem; color:var(--mut); }
+.acres { font-family:"Iowan Old Style", Palatino, Georgia, serif; font-size:1.5rem; color:var(--spruce); white-space:nowrap; font-variant-numeric:tabular-nums; }
+.acres span { font-size:.85rem; color:var(--mut); }
+.meta { display:flex; flex-wrap:wrap; gap:6px; margin:10px 0 0; }
+.chip { font-size:.74rem; background:var(--paper); border:1px solid var(--hair); border-radius:4px; padding:2px 8px; color:var(--ink); }
+.chip.owner { border-color:var(--moss); }
+.chip .prev { color:var(--mut); }
+.chip.mono, .mono { font-family:ui-monospace, "SF Mono", Menlo, monospace; font-size:.72rem; font-variant-numeric:tabular-nums; }
+.chip a { color:var(--spruce); text-decoration:none; border-bottom:1px solid var(--moss); }
+.chip a:focus-visible { outline:2px solid var(--spruce); outline-offset:2px; }
+.clause { margin:12px 0 0; padding:10px 14px; border-left:3px solid var(--spruce); background:#f1f5f0; font-size:.9rem; color:#2c3b31; }
+.tier-none .clause, .tier-intent_only .clause { border-left-color:var(--hair); background:#f6f6f4; }
+.constraints { margin:8px 0 0; font-size:.8rem; color:var(--mut); }
+.method { border-top:1px solid var(--hair); margin-top:56px; padding-top:20px; font-size:.85rem; color:var(--mut); max-width:72ch; }
+.method h2 { font-size:1rem; color:var(--ink); }
+@media (max-width:560px) { .parcel-head { flex-direction:column; gap:2px; } }
+</style>
+</head>
+<body>
+
+
+<div class="wrap">
+<p class="kicker">Fayette County · plat &amp; deed cross-reference · July 2, 2026</p>
+<h1>Greenways that could be deeded to LFUCG for food forests</h1>
+<p class="lede">All 36 "Recorded"-status greenways in the LFUCG greenway layer that match a PVA parcel, ranked by how easily the land could pass into public hands. Every parcel below was cross-referenced against its qPublic PVA record (owner, deed) and its recorded subdivision plat at the Fayette County Clerk (dedication language, verbatim where legible).</p>
+<div class="stats">
+  <div class="stat"><b>48.7 ac</b><span>Tier 1 — deed on request (17 parcels)</span></div>
+  <div class="stat"><b>28.9 ac</b><span>Tier 2 — mutual agreement (6 parcels)</span></div>
+  <div class="stat dim"><b>16.7 ac</b><span>Tiers 3–4 — transfer/intent (4 parcels)</span></div>
+  <div class="stat dim"><b>9</b><span>Tier 5 — no plat mechanism</span></div>
+</div>
+<section class="tier tier-shall_on_request">
+<header class="tier-head"><h2>Tier 1 — Deed on LFUCG request</h2><p class="tier-blurb">The plat obligates the owner to dedicate the lot to LFUCG whenever LFUCG asks. These are the ask-and-receive parcels.</p><p class="tier-stat"><b>17</b> parcels · <b>48.7</b> acres</p></header>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>4146 Sperling Dr</strong><span class="sub">Gess Property Unit 6-G (Chilesburg)</span></div>
+    <div class="acres">19.71<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Chilesburg Maintenance Assoc Inc <span class="prev">← Ball Homes Inc</span></span>
+    <span class="chip">East Hickman watershed</span>
+    <span class="chip mono">Plat N-731</span>
+    <span class="chip mono">DB 3874/300 · 8/10/2021</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38240990" target="_blank" rel="noopener">PVA 38240990</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.984599,-84.40165" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">Note 10: LOT 193 SHALL BE DEDICATED TO THE LFUCG... entity shall dedicate the property to LFUCG upon request by LFUCG; shall not be transferred without LFUCG approval; shared use trail intended</blockquote>
+  <p class="constraints">EAR-2; no tree canopy required (all greenway); storm/san/drainage &amp; UE</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>1013 Jouett Creek Dr</strong><span class="sub">Gess Property Unit 4-G</span></div>
+    <div class="acres">5.39<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Chilesburg Maintenance Assoc Inc <span class="prev">← Ball Homes Inc</span></span>
+    <span class="chip">East Hickman watershed</span>
+    <span class="chip mono">Plat N-726</span>
+    <span class="chip mono">DB 3874/300 · 8/10/2021</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38239560" target="_blank" rel="noopener">PVA 38239560</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.991052,-84.395743" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">Note 10: LOT 127 SHALL BE DEDICATED TO LFUCG... entity shall dedicate upon request by LFUCG; shared use trail intended</blockquote>
+  <p class="constraints">Detention offsite; no dwellings; all greenway, no tree canopy required</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>816 Henderson Dr</strong><span class="sub">Highland Lakes Unit 7-A</span></div>
+    <div class="acres">5.24<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Pinnacle Homeowners Association Inc <span class="prev">← Pinnacle Development Ii Llc</span></span>
+    <span class="chip">West Hickman watershed</span>
+    <span class="chip mono">Plat L-613</span>
+    <span class="chip mono">DB 2617/413 · 1/17/2006</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38076160" target="_blank" rel="noopener">PVA 38076160</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.954674,-84.509296" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">Lots 133,134,135 shall be dedicated to LFUCG when requested; LFUCG intends multi-use path through 133 &amp; 135</blockquote>
+  <p class="constraints">100-yr floodplain + drainage esmt; flood protection fencing; tree canopy preserved; adjacent Veterans Park</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>3210 Blackford Pkwy</strong><span class="sub">Blackford Property Phase 4</span></div>
+    <div class="acres">5.02<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Blackford Oaks Place Owners Assoc Inc <span class="prev">← Ball Homes Llc</span></span>
+    <span class="chip">North Elkhorn watershed</span>
+    <span class="chip mono">Plat R-259</span>
+    <span class="chip mono">DB 3965/705 · 6/1/2022</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38223680" target="_blank" rel="noopener">PVA 38223680</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=38.017525,-84.392278" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">Note 10: GREENWAY AREAS SHALL BE DEDICATED TO THE LFUCG... walking path or shared trail intent; upon request by LFUCG</blockquote>
+  <p class="constraints">Floodplain through lots 2/3; tree protection area; future trail access points; detention offsite regional</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>685 Kenova Trce</strong><span class="sub">Greendale Hills Unit 1-A</span></div>
+    <div class="acres">3.05<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Masterson Station <span class="prev">← Masterson Properties</span></span>
+    <span class="chip">Town Branch watershed</span>
+    <span class="chip mono">Plat L-541</span>
+    <span class="chip mono">DB 3432/492 · 9/20/2016</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38068630" target="_blank" rel="noopener">PVA 38068630</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=38.09584,-84.536132" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">Note 9: GREENWAY/OPEN SPACE AREA SHALL BE DEDICATED TO THE LFUCG WHEN REQUESTED BY THE LFUCG; LFUCG intends multi-use path</blockquote>
+  <p class="constraints">Detention easement on greenway maintained by LFUCG; sediment trap note; flood protection elevations</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>3190 Blackford Pkwy</strong><span class="sub">Blackford Property Phase 4</span></div>
+    <div class="acres">2.18<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Blackford Oaks Place Owners Assoc Inc <span class="prev">← Ball Homes Llc</span></span>
+    <span class="chip">North Elkhorn watershed</span>
+    <span class="chip mono">Plat R-259</span>
+    <span class="chip mono">DB 3965/705 · 6/1/2022</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38258360" target="_blank" rel="noopener">PVA 38258360</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=38.019076,-84.39446" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">Note 10: GREENWAY AREAS SHALL BE DEDICATED TO THE LFUCG... walking path or shared trail intent; upon request by LFUCG</blockquote>
+  <p class="constraints">Floodplain through lots 2/3; tree protection area; future trail access points; detention offsite regional</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>475 Waveland Museum Ln</strong><span class="sub">Sunny Slope Farm Unit 1-H</span></div>
+    <div class="acres">1.7<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Sunny Slope Farms Hoa Inc <span class="prev">← Ball Homes Llc</span></span>
+    <span class="chip">South Elkhorn watershed</span>
+    <span class="chip mono">Plat N-784</span>
+    <span class="chip mono">DB 3597/63 · 7/9/2018</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38242830" target="_blank" rel="noopener">PVA 38242830</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.973168,-84.543464" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">LOT 44 SHALL BE DEDICATED TO LFUCG... entity shall dedicate upon request; standard Ball Homes punch-list clause</blockquote>
+  <p class="constraints">CLOMR floodplain revision; FEMA Zone AE; adjacent existing LFUCG land</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>2440 Prescott Ln</strong><span class="sub">Givens/Belmont Place Unit 1-B</span></div>
+    <div class="acres">1.5<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Belmont Farm Homeowners Association Inc <span class="prev">← Belmont Farm Partners Llc</span></span>
+    <span class="chip">Cane Run watershed</span>
+    <span class="chip mono">Plat L-950</span>
+    <span class="chip mono">DB 2338/718 · 12/9/2002</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38090790" target="_blank" rel="noopener">PVA 38090790</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=38.092649,-84.506543" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">DETENTION LOT (LOT 134) TO BE DEDICATED TO THE LFUCG WHEN REQUESTED BY THE LFUCG; HOA responsible for maintenance</blockquote>
+  <p class="constraints">Royal Springs Aquifer watershed restrictions; detention lot not pure greenway</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>1185 Deer Haven Ln</strong><span class="sub">Newmarket Ph 1 Unit 5</span></div>
+    <div class="acres">1.25<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Home Place <span class="prev">← Deer Haven Properties Llc</span></span>
+    <span class="chip">East Hickman watershed</span>
+    <span class="chip mono">Plat M-826</span>
+    <span class="chip mono">DB 2831/387 · 9/9/2008</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38182870" target="_blank" rel="noopener">PVA 38182870</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.999712,-84.396565" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">Note 17: LOT 9 SHALL BE DEDICATED TO THE LFUCG WHEN [requested]; HOA maintains; 50-ft no-build greenway buffer per conditional zoning</blockquote>
+  <p class="constraints">FEMA floodplain; stormwater retention/WQ control area on lot</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>817 Henderson Dr</strong><span class="sub">Highland Lakes Unit 7-A</span></div>
+    <div class="acres">1.02<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Pinnacle Homeowners Association Inc <span class="prev">← Pinnacle Development Ii Llc</span></span>
+    <span class="chip">West Hickman watershed</span>
+    <span class="chip mono">Plat L-613</span>
+    <span class="chip mono">DB 2617/401 · 1/17/2006</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38076170" target="_blank" rel="noopener">PVA 38076170</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.955239,-84.505993" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">Lots 133,134,135 shall be dedicated to LFUCG when requested; LFUCG intends multi-use path through 133 &amp; 135</blockquote>
+  <p class="constraints">100-yr floodplain + drainage esmt; flood protection fencing; tree canopy preserved; adjacent Veterans Park</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>3757 Kings Glen Park</strong><span class="sub">Wynndale Subdivision Lot 1 (Kings Glen)</span></div>
+    <div class="acres">0.88<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Miller Tammy L Ttee <span class="prev">← Klinger Sara Jane Hromadka</span></span>
+    <span class="chip">South Elkhorn watershed</span>
+    <span class="chip mono">Plat R-562</span>
+    <span class="chip mono">DB 3841/638 · 4/20/2021</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38266690" target="_blank" rel="noopener">PVA 38266690</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.988678,-84.568082" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">LOT 23 SHALL BE DEDICATED TO THE LFUCG IF LFUCG [decides] TO CONSTRUCT AND MAINTAIN A MULTI-USE TRAIL adjacent to creek</blockquote>
+  <p class="constraints">FEMA floodplain; tree protection along creek; private street</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>4154 Starrush Pl</strong><span class="sub">Gess Property Unit 6-B</span></div>
+    <div class="acres">0.58<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Chilesburg Maintenance Assoc Inc <span class="prev">← Chilesburg Maintenance Assoc I</span></span>
+    <span class="chip">East Hickman watershed</span>
+    <span class="chip mono">Plat N-408</span>
+    <span class="chip mono">DB 3874/300 · 8/10/2021</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38226250" target="_blank" rel="noopener">PVA 38226250</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.985517,-84.399191" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">Note 13: LOT 150 OWNED/MAINTAINED BY HOA UNTIL LFUCG REQUESTS dedication; LFUCG plans multi-use trail through it</blockquote>
+  <p class="constraints">Detention offsite; tree canopy 3.5 ac required</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>4020 Todds Rd</strong><span class="sub">Gess Property Unit 3-A</span></div>
+    <div class="acres">0.38<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Chilesburg Maintenance Assoc Inc <span class="prev">← Ball Homes Inc</span></span>
+    <span class="chip">East Hickman watershed</span>
+    <span class="chip mono">Plat L-688</span>
+    <span class="chip mono">DB 3874/300 · 8/10/2021</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38082090" target="_blank" rel="noopener">PVA 38082090</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.994842,-84.397082" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">Note 9: OPEN SPACE (LOTS 87, 88 &amp; 89) TO BE DEDICATED TO THE LFUCG WHEN REQUESTED BY THE LFUCG; Note 10: LFUCG intends multi-use trail in Lot 89 (future greenway along I-75)</blockquote>
+  <p class="constraints">Lot 87 doubles as detention w/ HOA fallback; construction access via Todds Rd only</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>4793 Willman Way</strong><span class="sub">Gess Property Unit 6-E</span></div>
+    <div class="acres">0.36<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Chilesburg Maintenance Assoc Inc <span class="prev">← Ball Homes Inc</span></span>
+    <span class="chip">East Hickman watershed</span>
+    <span class="chip mono">Plat N-727</span>
+    <span class="chip mono">DB 3874/300 · 8/10/2021</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38239980" target="_blank" rel="noopener">PVA 38239980</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.986362,-84.400762" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">Note 14: LOT 191 OWNED/MAINTAINED BY HOA UNTIL THE LFUCG REQUESTS TRANSFER OF OWNERSHIP AND MAINTENANCE; LFUCG plans multi-use trail through Lot 191</blockquote>
+  <p class="constraints">Overflow swale notes; HOA dues apply; per approved dev plan</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>414 Hays Blvd</strong><span class="sub">Richardson Property Unit 7</span></div>
+    <div class="acres">0.33<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Richardson Development Co Llc</span>
+    <span class="chip">East Hickman watershed</span>
+    <span class="chip mono">Plat M-413</span>
+    <span class="chip mono">DB 2521/574 · 1/7/2005</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38141450" target="_blank" rel="noopener">PVA 38141450</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.983008,-84.409032" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">Note 13: LOT 69 SHALL BE TRANSFERRED TO L.F.U.C.G. (greenspace 0.29 ac near Hays Blvd); Lot 68 to Fayette Co Board of Education</blockquote>
+  <p class="constraints">No trail wording; transfer timing unstated; medians/HOA areas HOA-maintained</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>1028 Bryce Pt</strong><span class="sub">Gess Property Unit 3-A</span></div>
+    <div class="acres">0.07<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Chilesburg Maintenance Assoc Inc <span class="prev">← Ball Homes Inc</span></span>
+    <span class="chip">East Hickman watershed</span>
+    <span class="chip mono">Plat L-688</span>
+    <span class="chip mono">DB 3874/300 · 8/10/2021</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38082020" target="_blank" rel="noopener">PVA 38082020</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.995981,-84.398201" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">Note 9: OPEN SPACE (LOTS 87, 88 &amp; 89) TO BE DEDICATED TO THE LFUCG WHEN REQUESTED BY THE LFUCG; Note 10: LFUCG intends multi-use trail in Lot 89 (future greenway along I-75)</blockquote>
+  <p class="constraints">Lot 87 doubles as detention w/ HOA fallback; construction access via Todds Rd only</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>3254 Tranquility Pt</strong><span class="sub">Blackford Property Ph 1 Unit 5-C</span></div>
+    <div class="acres">0.04<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Ball Homes Llc <span class="prev">← Ball Bryant Llc</span></span>
+    <span class="chip">North Elkhorn watershed</span>
+    <span class="chip mono">Plat R-177</span>
+    <span class="chip mono">DB 2946/272 · 5/14/2010</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38256510" target="_blank" rel="noopener">PVA 38256510</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=38.023731,-84.393667" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">Note 13: LOT 404C SHALL BE DEDICATED TO THE LFUCG... standard Ball Homes punch-list clause; entity shall dedicate upon request; LFUCG notified of any transfer</blockquote>
+  <p class="constraints">Detention offsite regional; FEMA LOMR-F floodplain revision; developer maintains pending acceptance</p>
+</article>
+</section><section class="tier tier-mutual_agreement">
+<header class="tier-head"><h2>Tier 2 — Mutual agreement</h2><p class="tier-blurb">The plat contemplates dedication to LFUCG, but only "when agreed/decided by the developer or HOA and the LFUCG." A willing owner is all that's missing.</p><p class="tier-stat"><b>6</b> parcels · <b>28.9</b> acres</p></header>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>1750 Old Higbee Mill Rd</strong><span class="sub">Wynndale Development LLC Property</span></div>
+    <div class="acres">14.69<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Open Green Llc <span class="prev">← Wynndale Development Llc</span></span>
+    <span class="chip">South Elkhorn watershed</span>
+    <span class="chip mono">Plat R-609</span>
+    <span class="chip mono">DB 3683/39 · 7/11/2019</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38269570" target="_blank" rel="noopener">PVA 38269570</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.989852,-84.571309" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">GREENWAY TO BE DEDICATED TO THE LFUCG WHEN AGREED TO BY THE DEVELOPER/HOA AND THE LFUCG; LFUCG intends multi-use trail</blockquote>
+  <p class="constraints">100-yr floodplain (FEMA); tree protection area; non-building plat</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>446 Southpoint Dr</strong><span class="sub">Highland Lakes Unit 8-C</span></div>
+    <div class="acres">11.07<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Pinnacle Homeowners Association Inc <span class="prev">← Pinnacle Development Ii Llc</span></span>
+    <span class="chip">West Hickman watershed</span>
+    <span class="chip mono">Plat M-522</span>
+    <span class="chip mono">DB 3214/70 · 1/28/2014</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38153570" target="_blank" rel="noopener">PVA 38153570</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.956685,-84.516226" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">GREENWAY TO BE DEDICATED TO THE LFUCG WHEN DECIDED UPON BY THE DEVELOPER AND BY THE LFUCG; LFUCG intent to develop multiuse trail; developer/HOA maintains until transfer</blockquote>
+  <p class="constraints">Floodplain per catch basin benchmark; util &amp; drain easement</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>453 Southpoint Dr</strong><span class="sub">Highland Lakes Unit 1-G</span></div>
+    <div class="acres">2.18<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Pinnacle Homeowners Association Inc <span class="prev">← Pinnacle Development Ii Llc</span></span>
+    <span class="chip">West Hickman watershed</span>
+    <span class="chip mono">Plat L-771</span>
+    <span class="chip mono">DB 3214/62 · 1/28/2014</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38088300" target="_blank" rel="noopener">PVA 38088300</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.959293,-84.518545" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">GREENWAY TO BE DEDICATED TO THE LFUCG WHEN DECIDED UPON BY THE DEVELOPER AND BY THE LFUCG; multi-use trail intent</blockquote>
+  <p class="constraints">Floodplain on lot; foundation drainage notes</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>652 Skyview Ln</strong><span class="sub">Greendale Hills (Downing) Unit 3-E</span></div>
+    <div class="acres">0.5<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Masterson Station <span class="prev">← Baker Haydon Properties Llc</span></span>
+    <span class="chip">Town Branch watershed</span>
+    <span class="chip mono">Plat M-724</span>
+    <span class="chip mono">DB 3432/480 · 9/20/2016</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38172130" target="_blank" rel="noopener">PVA 38172130</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=38.096893,-84.534243" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">Note 9: Lots 143 &amp; 144 (652/653 Skyview Ln) shall be dedicated to the LFUCG when agreed to by the HOA and the LFUCG; LFUCG maintenance when requested, HOA until then</blockquote>
+  <p class="constraints">Detention on site (greenway doubles as detention); storm/san easements across greenway lots</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>4555 Parsons Lane</strong><span class="sub">Gess Property Unit 14A</span></div>
+    <div class="acres">0.4<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Chilesburg Maintenance Assoc Inc <span class="prev">← Ball Homes Inc</span></span>
+    <span class="chip">East Hickman watershed</span>
+    <span class="chip mono">Plat M-122</span>
+    <span class="chip mono">DB 3874/300 · 8/10/2021</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38115270" target="_blank" rel="noopener">PVA 38115270</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.983401,-84.409192" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">Boxed note: LFUCG intends multi-use trail on Lot 115; LOT 115 SHALL BE DEDICATED TO THE LFUCG WHEN AGREED UPON BY THE DEVELOPER AND THE LFUCG</blockquote>
+  <p class="constraints">100-yr floodplain crossing open-space lot; expansion-area storm facility off Hays Blvd</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>408 Lanarkshire Pl</strong><span class="sub">Gess Property Unit 14C</span></div>
+    <div class="acres">0.04<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Ball Homes Inc</span>
+    <span class="chip">East Hickman watershed</span>
+    <span class="chip mono">Plat M-433</span>
+    <span class="chip mono">DB 2164/526 · 10/27/2000</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38187260" target="_blank" rel="noopener">PVA 38187260</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.982076,-84.40783" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">Note 12: LOTS 45A &amp; 46A SHALL BE DEDICATED TO THE LFUCG WHEN AGREED UPON BY THE DEVELOPER/HOA AND THE LFUCG; LFUCG intends multi-use trail</blockquote>
+  <p class="constraints">Detention off-site; HOA membership; Chilesburg Rd tree preservation</p>
+</article>
+</section><section class="tier tier-detention_transfer">
+<header class="tier-head"><h2>Tier 3 — Detention-lot transfer</h2><p class="tier-blurb">The plat directs a detention parcel to be transferred or sold to LFUCG. Usable land, but engineered stormwater basins constrain planting.</p><p class="tier-stat"><b>2</b> parcels · <b>9.5</b> acres</p></header>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>771 Dawson Springs Way</strong><span class="sub">Newtown Springs Unit 2B</span></div>
+    <div class="acres">5.95<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Palumbo Properties Inc</span>
+    <span class="chip">Cane Run watershed</span>
+    <span class="chip mono">Plat M-975</span>
+    <span class="chip mono">DB 2623/319 · 2/9/2006</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38195670" target="_blank" rel="noopener">PVA 38195670</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=38.08096,-84.486712" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">LFUCG DETENTION AREA 5.89 AC — parcel to be transferred to LFUCG and maintained by LFUCG</blockquote>
+  <p class="constraints">Detention parcel, not greenway; overflow swale notes; floodplain setbacks</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>4311 Tradition Way</strong><span class="sub">Doris G. Phelps Property Ph 1</span></div>
+    <div class="acres">3.57<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Tradition At Parks Edge Townhome <span class="prev">← Commonwealth Dev Company Llc</span></span>
+    <span class="chip">East Hickman watershed</span>
+    <span class="chip mono">Plat M-158</span>
+    <span class="chip mono">DB 3599/32 · 7/13/2018</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38120440" target="_blank" rel="noopener">PVA 38120440</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.985937,-84.419799" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">Note 10: LOT 28 SHALL BE TRANSFERRED OR SOLD TO THE LFUCG (regional detention basin); 10&#x27; pedestrian access easement to Jacobson Park</blockquote>
+  <p class="constraints">Detention basin; pedestrian easement to park; private street liabilities</p>
+</article>
+</section><section class="tier tier-intent_only">
+<header class="tier-head"><h2>Tier 4 — Intent or purchase only</h2><p class="tier-blurb">Greenway/park language exists but with no dedication mechanism — LFUCG would have to negotiate or buy.</p><p class="tier-stat"><b>2</b> parcels · <b>7.2</b> acres</p></header>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>901 Red Mile Rd</strong><span class="sub">Red Mile Square</span></div>
+    <div class="acres">3.82<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Red Mile Square Inc <span class="prev">← Morprop Inc</span></span>
+    <span class="chip">Wolf Run watershed</span>
+    <span class="chip mono">Plat B-553</span>
+    <span class="chip mono">DB 1204/218 · 7/24/1978</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=15254654" target="_blank" rel="noopener">PVA 15254654</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=38.041721,-84.525885" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">Developer agrees to submit amended plat if UCG desires to PURCHASE portion of Lot F-1 for public park</blockquote>
+  <p class="constraints">1978 plat; retention easements owner-maintained; purchase-contingent only</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>645 Mannington Pl</strong><span class="sub">NDC/Wellington Unit 5 Townhouse</span></div>
+    <div class="acres">3.4<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Wellington Homeowners Association Inc <span class="prev">← Wellington Maintenance Assoc I</span></span>
+    <span class="chip">South Elkhorn watershed</span>
+    <span class="chip mono">Plat M-595</span>
+    <span class="chip mono">DB 2667/676 · 7/31/2006</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38100080" target="_blank" rel="noopener">PVA 38100080</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.998763,-84.545005" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">No buildings in greenways; greenways+detention maintained by Wellington HOA per 1997 Agreed Judgment; bike path reservation dedicated as easement if built</blockquote>
+  <p class="constraints">1997 Agreed Judgment stormwater org; Lot 13 reserved for LFUCG ROW</p>
+</article>
+</section><section class="tier tier-none">
+<header class="tier-head"><h2>Tier 5 — No plat mechanism</h2><p class="tier-blurb">Recorded greenway with no transfer language found on the plat. Acquisition would be a plain negotiation with the owner.</p><p class="tier-stat"><b>9</b> parcels · <b>20.6</b> acres</p></header>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>832 Chilesburg Ct</strong><span class="sub">Gess Property Unit 3-B</span></div>
+    <div class="acres">4.88<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Chilesburg Maintenance Assoc Inc <span class="prev">← Ball Homes Inc</span></span>
+    <span class="chip">East Hickman watershed</span>
+    <span class="chip mono">Plat L-927</span>
+    <span class="chip mono">DB 3874/300 · 8/10/2021</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38088310" target="_blank" rel="noopener">PVA 38088310</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.995274,-84.401042" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">Lot 1 non-building, maintained by LFUCG (open space/drainage/UE 3.58 ac); no dedication mechanism</blockquote>
+  <p class="constraints">Detention off-site; floodplain building lines; special design area</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>209 Hays Blvd</strong><span class="sub">Walnut Creek Unit 1</span></div>
+    <div class="acres">3.36<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Walnut Creek Homeowners Assn <span class="prev">← Cutter Homes Ltd</span></span>
+    <span class="chip">East Hickman watershed</span>
+    <span class="chip mono">Plat L-941</span>
+    <span class="chip mono">DB 2608/333 · 12/7/2005</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38099440" target="_blank" rel="noopener">PVA 38099440</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.984333,-84.418255" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">Adjacent parcel already LFUCG-owned 3.21 ac; no dedication mechanism</blockquote>
+  <p class="constraints">HOA maintains open areas; flood protection elevations; exactions</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>500 Burgin Pass</strong><span class="sub">Gess Property Unit 13-A Sec 1</span></div>
+    <div class="acres">2.17<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Chilesburg Maintenance Assoc Inc <span class="prev">← Ball Homes Inc</span></span>
+    <span class="chip">East Hickman watershed</span>
+    <span class="chip mono">Plat M-351</span>
+    <span class="chip mono">DB 3874/300 · 8/10/2021</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38133570" target="_blank" rel="noopener">PVA 38133570</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.98568,-84.408405" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">Lot 120 open space corridor w/ HOA-maintained paved path; Lot 122 greenway/storm/detention 1.83 ac; no dedication language</blockquote>
+  <p class="constraints">Path HOA-maintained; greenway doubles as detention; no exactions due</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>273 Ruccio Way</strong><span class="sub">NDC/Wellington Unit 1A (Reynolds Rd)</span></div>
+    <div class="acres">1.99<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Saint Sierra Lexington Llc <span class="prev">← Vre Storage Lexington Llc</span></span>
+    <span class="chip">South Elkhorn watershed</span>
+    <span class="chip mono">Plat K-819</span>
+    <span class="chip mono">DB 4032/503 · 7/27/2023</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38013510" target="_blank" rel="noopener">PVA 38013510</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.998486,-84.530655" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause"><em>No dedication language found.</em></blockquote>
+  <p class="constraints">1997 Agreed Judgment stormwater org; gas line easements</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>3200 Clays Mill Rd</strong><span class="sub">NDC/Wellington Unit 4 Sec 2</span></div>
+    <div class="acres">1.95<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Lfucg Public Facilities Corp <span class="prev">← Cdi Lexington Llc</span></span>
+    <span class="chip">Town Branch watershed</span>
+    <span class="chip mono">Plat L-722</span>
+    <span class="chip mono">DB 2300/537 · 6/28/2002</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38083670" target="_blank" rel="noopener">PVA 38083670</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=38.001108,-84.545178" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">Parcels J &amp; K designated for PARK USE ONLY per Agreed Judgment</blockquote>
+  <p class="constraints">1997 Agreed Judgment; cemetery on Parcel J; ROW dedications</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>410 Sporting Ct</strong><span class="sub">NDC Unit 3 Lot 10 (City Church)</span></div>
+    <div class="acres">1.85<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Ukrainian Pentecostal Church Inc <span class="prev">← Argent Institutional Trust Com</span></span>
+    <span class="chip">South Elkhorn watershed</span>
+    <span class="chip mono">Plat S-543</span>
+    <span class="chip mono">DB 4106/82 · 11/27/2024</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38013480" target="_blank" rel="noopener">PVA 38013480</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.999586,-84.533383" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause"><em>No dedication language found.</em></blockquote>
+  <p class="constraints">Access easement terminates on Dorchester acceptance; dev plan required</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>177 Bittersweet Way</strong><span class="sub">Mahan/Waterford consolidation</span></div>
+    <div class="acres">1.71<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Glasford Subdivision Homeowners <span class="prev">← Rml Construction Llp</span></span>
+    <span class="chip">West Hickman watershed</span>
+    <span class="chip mono">Plat S-193</span>
+    <span class="chip mono">DB 3908/517 · 10/29/2021</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38058410" target="_blank" rel="noopener">PVA 38058410</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.967443,-84.527062" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause">Consolidates remnants INTO existing greenway lot 242 (177 Bittersweet Way); no dedication mechanism</blockquote>
+  <p class="constraints">100-yr FEMA floodplain; Ball Homes/RML + Mahan Family LP owners</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>3798 Pinecrest Way</strong><span class="sub">Pinecrest Unit 1-E Lot 20</span></div>
+    <div class="acres">1.51<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">10Fc Sbhw Llc</span>
+    <span class="chip">South Elkhorn watershed</span>
+    <span class="chip mono">Plat N-799</span>
+    <span class="chip mono">DB 2992/707 · 2/15/2011</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38244500" target="_blank" rel="noopener">PVA 38244500</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.985377,-84.561588" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause"><em>No dedication language found.</em></blockquote>
+  <p class="constraints">HOA maintains detention; LFUCG right of entry; landscape buffer Man O War</p>
+</article>
+<article class="parcel">
+  <div class="parcel-head">
+    <div class="addr"><strong>3225 Keithshire Way</strong><span class="sub">NDC/Wellington Unit 5F</span></div>
+    <div class="acres">1.19<span> ac</span></div>
+  </div>
+  <div class="meta">
+    <span class="chip owner" title="Current owner (PVA)">Wellington Homeowners Association Inc <span class="prev">← Ball Homes Inc</span></span>
+    <span class="chip">South Elkhorn watershed</span>
+    <span class="chip mono">Plat L-537</span>
+    <span class="chip mono">DB 2700/435 · 11/28/2006</span>
+    <span class="chip links"><a href="https://qpublic.schneidercorp.com/Application.aspx?AppID=1019&LayerID=21445&PageTypeID=4&PageID=9143&KeyValue=38066850" target="_blank" rel="noopener">PVA 38066850</a>&nbsp;·&nbsp;<a href="https://www.google.com/maps/search/?api=1&query=37.993896,-84.541834" target="_blank" rel="noopener">map</a></span>
+  </div>
+  <blockquote class="clause"><em>No dedication language found.</em></blockquote>
+  <p class="constraints">1997 Agreed Judgment; Wellington HOA maintains detention</p>
+</article>
+</section>
+<div class="method">
+<h2>Method &amp; caveats</h2>
+<p>Source layers: LFUCG greenway GeoJSON (Greenways &amp; Parcels Viewer), qPublic Fayette PVA reports (owner, sales, land-use), and recorded plats pulled from fayettedeeds.com by cabinet/slide. Dedication quotes were transcribed from scanned plats — several scans are degraded; verify against the recorded plat (saved in <span class="mono">~/lt/.report-data/greenway-food-forests/plats/</span>) before acting on any one parcel. Nearly all Tier 1–2 lots sit in floodplain and carry drainage/utility easements; detention lots are engineered stormwater facilities where the Division of Engineering controls planting. "Owner" is the January 2026 PVA owner of record.</p>
+</div>
+</div>
+</body>
+</html>
